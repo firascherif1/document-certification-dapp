@@ -1,0 +1,117 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.left-panel, .right-panel {
+  flex: 1;
+  padding: 40px;
+}
+
+.left-panel {
+  border-top-left-radius: 3%;
+  border-bottom-left-radius: 3%;
+  background: #5c8ba7b2;
+  border-right: 0px solid #ddd;
+}
+
+.left-panel h1 {
+  color: #101441;
+  margin-bottom: 10px;
+}
+
+.left-panel h2 {
+  color: #18204f;
+  margin-bottom: 20px;
+}
+
+.left-panel p {
+  color: #000000;
+  line-height: 1.5;
+}
+
+.left-panel .illustration {
+  display: block;               /* nécessaire pour que margin auto fonctionne */
+  margin: 30px auto 0 auto;
+  max-width: 550px; /* enlève la limite */
+  /* opacity: 0.6;   */
+  border-radius: 15px; /* coins arrondis */
+  border: 2px solid #ddd; /* bordure grise douce */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  align-items: center;
+}
+
+.right-panel {
+  border-bottom-right-radius: 3%;
+  border-top-right-radius: 3%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: start;
+}
+
+.right-panel h2 {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 10px 5px 0 0;
+  padding: 10px 20px;
+  border: none;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+.message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.message.success {
+  color: green;
+}
+
+.message.error {
+  color: red;
+}
+
+.metamask-warning {
+  color: red;
+  font-weight: bold;
+}
+
+.connected {
+  color: green;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* pour centrer horizontalement */
+  justify-content: center; /* pour centrer verticalement */
+  background-color:#5698c1;
+}
+
+.interaction-box {
+  background: rgba(255, 255, 255, 0.222); /* léger blanc transparent */
+  backdrop-filter: blur(10px);           /* flou appliqué derrière */
+  -webkit-backdrop-filter: blur(10px);   /* compatibilité Safari */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+    width: 450px;   /* largeur fixe */
+  height: 300;  /* hauteur fixe */
+}
+
+
